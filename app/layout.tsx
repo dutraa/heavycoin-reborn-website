@@ -1,35 +1,17 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
+const title = 'HeavyCoin Reborn | Project Overview';
+const description = 'The community-led revival of HeavyCoin: its HEFTY1 mining roots, proposed checkpoint design, and path to public testing.';
+
 export const metadata: Metadata = {
-  title: 'HeavyCoin Reborn | Risen. Resistant. Rewarding.',
-  description:
-    'A polished Vercel-ready landing page for HeavyCoin Reborn: hybrid consensus, democratic governance, and a community-led revival.',
-  metadataBase: new URL('https://example.com'),
-  openGraph: {
-    title: 'HeavyCoin Reborn',
-    description:
-      'Community-led revival of a classic cryptocurrency with hybrid consensus and governance-first storytelling.',
-    url: 'https://example.com',
-    siteName: 'HeavyCoin Reborn',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'HeavyCoin Reborn',
-    description:
-      'A premium single-page site built for Vercel and ready for GitHub deployment.',
-  },
+  title,
+  description,
+  metadataBase: new URL('https://heavycoin-reborn-website.vercel.app'),
+  openGraph: { title, description, siteName: 'HeavyCoin Reborn', type: 'website', url: '/' },
+  twitter: { card: 'summary', title, description },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="en"><body>{children}</body></html>;
 }

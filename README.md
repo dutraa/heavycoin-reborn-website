@@ -1,48 +1,22 @@
-# HeavyCoin Reborn Website
+# HeavyCoin Reborn website
 
-A polished, Vercel-ready Next.js landing page inspired by your original baseline starter.
-
-## What changed from the baseline
-
-- Stronger visual branding and hierarchy
-- More premium hero section
-- Better card layouts and section rhythm
-- Cleaner tokenomics and roadmap presentation
-- Easier-to-extend code structure for future features
-- Ready for GitHub -> Vercel deployment
-
-## Stack
-
-- Next.js 16.2.1
-- React 19
-- TypeScript
-- App Router
-- Plain CSS for simpler setup and fewer moving parts
+This repository serves the project overview. It does not contain node or wallet software or perform transactions.
 
 ## Local development
 
-```bash
+Use Node.js 20.9 or newer.
+
+```sh
 npm install
 npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Open http://localhost:3000. To test the production output, use `npm run build` followed by `npm run start`.
 
-## Deploy to Vercel
+## Content
 
-1. Create a new GitHub repo.
-2. Upload this project.
-3. Push to GitHub.
-4. Import the repo into Vercel.
-5. Deploy.
+- `app/page.tsx`: project overview, design and roadmap.
+- `app/globals.css`: responsive visual system.
+- `app/layout.tsx` and `app/icon.svg`: page metadata and site icon.
 
-Vercel will detect Next.js automatically.
-
-## Good next upgrades
-
-- Replace placeholder contact and social links
-- Add a live countdown timer
-- Hook in wallet connect
-- Add docs / FAQ pages
-- Add network stats or governance proposals
-- Create a custom logo and OG image
+Roadmap entries describe gated steps, not scheduled launch dates. Historical project links are references, not instructions for the proposed upgrade.
