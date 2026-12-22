@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 const title = 'HeavyCoin Reborn | Project Overview';
-const description = 'The community-led revival of HeavyCoin: its HEFTY1 mining roots, proposed checkpoint design, and path to public testing.';
+const description = 'The community-led revival of HeavyCoin: HEFTY1 hybrid consensus, Phase 3 regtest baseline, 84M lifetime issuance cap, staking and the path to public testing.';
 
 export const metadata: Metadata = {
   title,

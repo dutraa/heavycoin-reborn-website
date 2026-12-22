@@ -11,12 +11,12 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. To test the production output, use `npm run build` followed by `npm run start`.
+Open http://localhost:3000. Run `npm run lint` and `npm run build` before deploying. To test the production output, use `npm run start`.
 
 ## Content
 
-- `app/page.tsx`: project overview, design and roadmap.
+- `app/page.tsx`: project overview, protocol and staking specifications, tokenomics, roadmap, whitepaper summary and FAQ.
 - `app/globals.css`: responsive visual system.
 - `app/layout.tsx` and `app/icon.svg`: page metadata and site icon.
 
-Roadmap entries describe gated steps, not scheduled launch dates. Historical project links are references, not instructions for the proposed upgrade.
+The December 22, 2026 specification and Phase 3 milestones describe a verified regtest consensus baseline. Phase 4 and the 2027 public testnet and mainnet targets are gated plans, not live network availability. Historical project links are references, not instructions for the revival.
