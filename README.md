@@ -15,8 +15,8 @@ Open http://localhost:3000. Run `npm run lint` and `npm run build` before deploy
 
 ## Content
 
-- `app/page.tsx`: project overview, protocol and staking specifications, tokenomics, roadmap, whitepaper summary and FAQ.
+- `app/page.tsx`: project overview, protocol and staking specifications, security and Testnet RC1 details, snapshot claims, tokenomics, roadmap, whitepaper summary and FAQ.
 - `app/globals.css`: responsive visual system.
 - `app/layout.tsx` and `app/icon.svg`: page metadata and site icon.
 
-The December 22, 2026 specification and Phase 3 milestones describe a verified regtest consensus baseline. Phase 4 and the 2027 public testnet and mainnet targets are gated plans, not live network availability. Historical project links are references, not instructions for the revival.
+The December 23, 2026 specification covers Phase 4 Public Testnet RC1 (phase4-testnet-rc1), with 18/18 suites verified per the project whitepaper. Phase 5 prepares open public testnet launch and pre-mainnet hardening. The Q2 and Q3 2027 dates are targets, not live network availability; mainnet remains fail-closed. Historical project links are references, not instructions for the revival.
