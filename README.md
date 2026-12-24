@@ -15,8 +15,8 @@ Open http://localhost:3000. Run `npm run lint` and `npm run build` before deploy
 
 ## Content
 
-- `app/page.tsx`: project overview, protocol and staking specifications, security and Testnet RC1 details, snapshot claims, tokenomics, roadmap, whitepaper summary and FAQ.
+- `app/page.tsx`: project overview, protocol and staking specifications, security, Stratum pool and Testnet RC2 details, snapshot claims, tokenomics, roadmap, whitepaper summary and FAQ.
 - `app/globals.css`: responsive visual system.
 - `app/layout.tsx` and `app/icon.svg`: page metadata and site icon.
 
-The December 23, 2026 specification covers Phase 4 Public Testnet RC1 (phase4-testnet-rc1), with 18/18 suites verified per the project whitepaper. Phase 5 prepares open public testnet launch and pre-mainnet hardening. The Q2 and Q3 2027 dates are targets, not live network availability; mainnet remains fail-closed. Historical project links are references, not instructions for the revival.
+The December 24, 2026 specification covers Public Testnet RC2 (phase5-testnet-rc2, commit 7c971b2), with 20/20 suites verified per the project whitepaper. Phase 5 Steps 9A and 9B are complete: OpenSSL 3.x, Stratum pool tooling and accelerated testnet cadence. Steps 9C and 9D prepare open testing and pre-mainnet hardening. Mainnet remains fail-closed and the Q2 and Q3 2027 dates are targets, not live network availability. Historical project links are references, not revival instructions.

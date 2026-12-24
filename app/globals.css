@@ -98,3 +98,10 @@ summary:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
 .benchmark{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0;padding:.75rem 0;border-block:1px solid var(--rule)}
 .benchmark dt{font-weight:750;color:var(--copper);font-size:clamp(.95rem,2vw,1.25rem)}
 .benchmark dd{margin:.2rem 0 0;font-size:.73rem;color:var(--muted);line-height:1.35;overflow-wrap:anywhere}
+.cadence-table{margin:1rem 0;max-width:100%}
+.cadence-table table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.9rem;line-height:1.5}
+.cadence-table caption{text-align:left;color:var(--muted);font-size:.8rem;padding-bottom:.5rem}
+.cadence-table th,.cadence-table td{padding:.7rem .5rem;border-block:1px solid var(--rule);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.cadence-table thead th{color:var(--copper)}
+.cadence-table td{color:var(--muted)}
+@media(max-width:430px){.cadence-table table{font-size:.78rem}.cadence-table th,.cadence-table td{padding:.55rem .3rem}}
